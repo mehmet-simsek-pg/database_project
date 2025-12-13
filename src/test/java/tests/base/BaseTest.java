@@ -1,11 +1,9 @@
-package tests;
+package tests.base;
 
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
 import util.PropertiesReader;
 
-import java.io.IOException;
-import java.io.InputStream;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;

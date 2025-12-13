@@ -1,11 +1,12 @@
-package tests;
+package tests.salaries;
 
 import dao.SalariesDao;
 import org.testng.Assert;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
+import tests.base.BaseTest;
 
-public class TC_04 extends BaseTest{
+public class TC_04 extends BaseTest {
 
     private SalariesDao salariesDao;
 
@@ -21,6 +22,5 @@ public class TC_04 extends BaseTest{
         Assert.assertTrue(averageSalaryMale > 0,
                 "Erkek calisanlarin maas ortalamasi 0 dan büyük olmali");
 
-        double averageSalaryFemale = salariesDao.getSalaryByGender("");
     }
 }
